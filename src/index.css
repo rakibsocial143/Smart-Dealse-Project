@@ -1,0 +1,22 @@
+@import "tailwindcss";
+ @plugin "daisyui" {
+   themes: light --default;
+ }
+.my-bg{
+  background: var(--Linear, linear-gradient(125.07deg, rgba(99, 46, 227, 1) 0%,rgba(159, 98, 242, 1) 100%));
+}
+
+.my-text {
+  background: var(--Linear, linear-gradient(125.07deg, rgba(99, 46, 227, 1) 0%,rgba(159, 98, 242, 1) 100%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #9F62F2;
+  --color-secondary: #001931;
+}
